@@ -54,7 +54,7 @@ Configures object lifecycle rules for an S3 bucket, enabling automatic transitio
 
 ```hcl
 module "bucket_lifecycle" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws.git?ref=v1.1.1"
 
   context   = module.this.context
   bucket_id = module.bucket.bucket_id
