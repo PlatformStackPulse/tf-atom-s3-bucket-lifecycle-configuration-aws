@@ -1,6 +1,19 @@
 # Changelog
 
 
+<a name="v1.1.1"></a>
+## [v1.1.1](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/compare/v1.1.1-fix-deprecated-id-attribute.15...v1.1.1) (2026-07-30)
+
+### Bug Fixes
+
+- replace deprecated .id attribute with .bucket ([#3](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/issues/3)) ([7295fd6](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/commit/7295fd61f2be2ced8d5726eb0f03b7a6cda13547))
+
+### Documentation
+
+- **changelog:** update CHANGELOG.md [skip ci] ([d9d3e7b](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/commit/d9d3e7b730bba4e0b60192a1d20f515102e0d7c4))
+- **changelog:** update CHANGELOG.md [skip ci] ([2c67079](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/commit/2c6707925bb17b9b7c1f20185864eeac22c60fc5))
+
+
 <a name="v1.1.1-fix-deprecated-id-attribute.15"></a>
 ## [v1.1.1-fix-deprecated-id-attribute.15](https://github.com/PlatformStackPulse/tf-atom-s3-bucket-lifecycle-configuration-aws/compare/v1.1.0...v1.1.1-fix-deprecated-id-attribute.15) (2026-07-30)
 
